@@ -142,7 +142,7 @@ fn download_taxonomy_zip(
 
     for i in 0..archive.len() {
         let mut entry = archive.by_index(i)?;
-        let entry_name = entry.name().to_owned();
+        let entry_name = entry.name()?.into_owned();
 
         // The zip has a top-level folder:
         // german-gaap-taxonomy-v6.9-2025-04-01/xbrl/de-gcd-2025-04-01/... Find

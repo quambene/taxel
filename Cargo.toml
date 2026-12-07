@@ -30,7 +30,7 @@ clap = { version = "3.2.14", default-features = false, features = ["std", "cargo
 dirs = "5"
 trash = "3"
 open = "5"
-zip = "2"
+zip = "9.9.0"
 reqwest = { version = "0.12", features = ["blocking"] }
 eframe = { version = "0.34.1", features = ["persistence"] }
 egui_extras = { version = "0.34.1", features = ["serde"] }
