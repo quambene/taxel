@@ -6,6 +6,7 @@ on:
 env:
   CARGO_TERM_COLOR: always
   ERIC_PATH: ERiC-45.2.6.0-Linux-x86_64/ERiC-45.2.6.0/Linux-x86_64
+  ERIC_VERSION: 45.2.6.0
   VENDOR_ID: 00000
 jobs:
   check:
