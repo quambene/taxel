@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 -->
 
-## v0.1.1 (unreleased)
+## v0.1.1 (2026-12-10)
 
 - fixed
   - Fix missing decimal places for aggregated fact values that sum to zero or a whole number
