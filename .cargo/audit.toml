@@ -7,16 +7,4 @@ ignore = [
     "RUSTSEC-2026-0195",
     # rkyv <0.8.17
     "RUSTSEC-2026-0235",
-    # zip <9.0.5, pulled in only by spreadsheet-ods 1.0.4 (pins `zip = "^6"`;
-    # taxel itself uses zip 9). Not reachable: spreadsheet-ods only calls
-    # `ZipArchive::new` + `by_name` (no `extract`, no `ZipStreamReader`) and
-    # enables only the `deflate` and `time` features (no `aes-crypto`, no
-    # `legacy-zip`). Remove once spreadsheet-ods depends on zip >=9.0.5.
-    "RUSTSEC-2026-0367", # SUID/SGID bits preserved by `extract`
-    "RUSTSEC-2026-0368", # symlink escape in `extract`
-    "RUSTSEC-2026-0369", # permissions applied through symlinks in `extract`
-    "RUSTSEC-2026-0429", # abort on large symlink entry in `extract`
-    "RUSTSEC-2026-0545", # AES auth code not checked
-    "RUSTSEC-2026-0547", # legacy Shrink/Reduce/Implode preallocation
-    "RUSTSEC-2026-0548", # `ZipStreamReader` local-header name mismatch
 ]

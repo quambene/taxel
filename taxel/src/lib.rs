@@ -3,7 +3,6 @@ mod ebilanz;
 pub mod elster;
 mod eric;
 mod instance_document;
-mod ods;
 mod report;
 mod taxonomy_loader;
 mod xbrl;
