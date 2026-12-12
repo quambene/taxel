@@ -14,11 +14,11 @@ run-release:
 
 # Run desktop app with hot reloading
 run-dev:
-    cd taxel-gui && RUST_LOG="taxel_gui=debug,taxel=debug" dx serve --hotpatch
+    cd taxel-gui && LD_LIBRARY_PATH="$ERIC_PATH/lib:${LD_LIBRARY_PATH:-}" RUST_LOG="taxel_gui=debug,taxel=debug" dx serve --hotpatch
 
 # Run desktop app with hot reloading and trace logging
 run-dev-trace:
-    cd taxel-gui && RUST_LOG="taxel_gui=trace,taxel=trace" dx serve --hotpatch
+    cd taxel-gui && LD_LIBRARY_PATH="$ERIC_PATH/lib:${LD_LIBRARY_PATH:-}" RUST_LOG="taxel_gui=trace,taxel=trace" dx serve --hotpatch
 
 # Run unit tests
 test-unit:
