@@ -1,5 +1,11 @@
 <!-- markdownlint-disable MD041 -->
 
+## Unreleased
+
+- added
+  - Set the app icon for the window (title bar, taskbar)
+  - Windows: open no console window next to the app in release builds
+
 ## v0.1.1 (2026-12-10)
 
 - fixed

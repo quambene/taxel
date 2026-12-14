@@ -1,3 +1,6 @@
+// Release builds: no console window next to the app on Windows
+#![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
+
 use eframe::egui::ViewportBuilder;
 use env_logger::{Builder, Env};
 use log::{info, warn};
@@ -21,7 +24,9 @@ fn main() -> Result<(), anyhow::Error> {
     }
 
     let options = eframe::NativeOptions {
-        viewport: ViewportBuilder::default().with_maximized(true),
+        viewport: ViewportBuilder::default().with_maximized(true).with_icon(
+            eframe::icon_data::from_png_bytes(include_bytes!("../assets/taxel.png"))?,
+        ),
         persistence_path,
         ..Default::default()
     };
