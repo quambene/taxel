@@ -1473,9 +1473,9 @@ checksum = "00d174d5400e5e8fd687ad1049e2f578285fa914201b1af7e8b112a4546bd826"
 
 [[package]]
 name = "eric-bindings"
-version = "0.7.3"
+version = "0.7.4"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "3ed9df49630ec3ec2504ebf69eef4c6c100498b4110b3477ecd290425909c768"
+checksum = "42aba2dea5a7e61c28afb56469ff8542cdafced71208eb1211bab0dca303bedf"
 
 [[package]]
 name = "eric-sdk"
