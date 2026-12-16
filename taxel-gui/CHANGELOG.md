@@ -1,6 +1,6 @@
 <!-- markdownlint-disable MD041 -->
 
-## Unreleased
+## v0.1.4 (2026-12-16)
 
 - fixed
   - Fall back to OpenGL rendering if no suitable graphics adapter is found for wgpu
