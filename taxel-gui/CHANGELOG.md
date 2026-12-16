@@ -1,5 +1,12 @@
 <!-- markdownlint-disable MD041 -->
 
+## v0.1.3 (2026-12-16)
+
+- added
+  - Support macOS x86_64 (Intel) with bundled ERiC bindings
+- changed
+  - Update dependencies
+
 ## v0.1.2 (2026-12-14)
 
 - added
