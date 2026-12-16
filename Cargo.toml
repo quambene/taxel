@@ -31,7 +31,8 @@ trash = "3"
 open = "5"
 zip = "9.9.0"
 reqwest = { version = "0.12", features = ["blocking"] }
-eframe = { version = "0.34.1", features = ["persistence"] }
+# glow: OpenGL fallback where wgpu finds no graphics adapter (e.g. macOS VMs)
+eframe = { version = "0.34.1", features = ["persistence", "glow"] }
 egui_extras = { version = "0.34.1", features = ["serde"] }
 rfd = "0.17.2"
 dioxus-devtools = "0.7.4"
